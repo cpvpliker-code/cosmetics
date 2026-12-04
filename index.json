@@ -1,5 +1,10 @@
 {
   "files": [
-    "wings/github_wings.bbmodel"
+    "headwear/HumanLost.bbmodel",
+    "headwear/ichimoji_256.gif",
+    "headwear/Japan.bbmodel",
+    "headwear/ningen_shikkaku_256.gif",
+    "headwear/Witch Hat V2.bbmodel",
+    "pets/small_dragon.bbmodel"
   ]
 }
